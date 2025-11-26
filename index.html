@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+  <!-- Font Awesome Icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!------------ HEADER ------------>
+  <header>
+    <a href="#" class="logo">Portfolio</a>
+
+    <ul class="navlist">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="menu-icon" id="menu-icon">&#9776;</div>
+  </header>
+
+  <!------------ HOME SECTION ------------>
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello, It's Me</h3>
+      <h1>RAJESHKUMAR J</h1>
+      <h3>And I'm a <span class="typing"></span></h3>
+      <p>Lorem ipsum dolor sit amet, consectetur elit. Modi aperiam architecto amet laudantium.</p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+
+      <a href="#" class="btn">Download CV</a>
+    </div>
+
+    <div class="home-img">
+      <div class="glow-border">
+        <img src="https://i.postimg.cc/mkC8G4pN/profile.png" alt="profile">
+      </div>
+    </div>
+  </section>
+
+  <!------------ ABOUT SECTION ------------>
+  <section class="about" id="about">
+    <div class="about-content">
+      <h2 class="heading">About <span>Me</span></h2>
+      <h3>Frontend Developer!</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia commodi assumenda molestias!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur vero repellat alias.
+      </p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </section>
+
+  <!------------ SKILLS SECTION (Updated) ------------>
+  <section class="skills" id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+      <div class="skill-box">
+        <h3>HTML</h3>
+        <p>Experienced in creating well-structured and SEO-friendly websites.</p>
+      </div>
+
+      <div class="skill-box">
+        <h3>CSS</h3>
+        <p>Skilled in modern layouts, animations, flexbox, and grid responsive designs.</p>
+      </div>
+
+      <div class="skill-box">
+        <h3>JavaScript</h3>
+        <p>Good at DOM manipulation, APIs, interactive UI, and logic building.</p>
+      </div>
+
+      <div class="skill-box">
+        <h3>React</h3>
+        <p>Knowledge of components, hooks, props, and building SPA applications.</p>
+      </div>
+    </div>
+  </section>
+
+  <!------------ PORTFOLIO ------------>
+  <section class="portfolio" id="portfolio">
+    <h2 class="heading">Latest <span>Project</span></h2>
+
+    <div class="portfolio-container">
+      <div class="portfolio-box"><img src="https://i.postimg.cc/Vkf9tC2c/p1.jpg"></div>
+      <div class="portfolio-box"><img src="https://i.postimg.cc/zfD6F9tf/p2.jpg"></div>
+      <div class="portfolio-box"><img src="https://i.postimg.cc/LXtQTqVL/p3.jpg"></div>
+      <div class="portfolio-box"><img src="https://i.postimg.cc/yxPwjJWB/p4.jpg"></div>
+      <div class="portfolio-box"><img src="https://i.postimg.cc/SxJxvFfM/p5.jpg"></div>
+      <div class="portfolio-box"><img src="https://i.postimg.cc/7ZF7G5J1/p6.jpg"></div>
+    </div>
+  </section>
+
+  <!------------ CONTACT ------------>
+  <section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <form>
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <textarea placeholder="Your Message"></textarea>
+      <button class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
